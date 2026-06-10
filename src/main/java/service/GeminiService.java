@@ -10,7 +10,8 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 
 public class GeminiService {
-    private static final String API_KEY = "AQ.Ab8RN6LRQEnmFkpwXbOMgg8B-_jrFuG2haJpDz-drGEZ2IwstA";
+    private static final String API_KEY =
+    System.getenv().getOrDefault("GEMINI_API_KEY", "YOUR_GEMINI_API_KEY");
     private static final String ENDPOINT =
 "https://generativelanguage.googleapis.com/v1/models/gemini-2.0-flash:generateContent?key=" + API_KEY;
 
